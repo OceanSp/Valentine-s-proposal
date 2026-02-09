@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Une question spéciale pour la Saint-Valentin"
+    />
+    <title>Saint-Valentin 💕</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Capoo decoration top -->
+    <img src="Photos/Capoo PNG transparent.png" alt="Capoo" class="capoo-top" />
+
+    <!-- Floating hearts animation -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Main Valentine Container -->
+    <div class="valentine-container">
+      <!-- Polaroid 1 - Large (top left) -->
+      <div class="polaroid polaroid-large polaroid-1">
+        <div class="polaroid-image">
+          <img
+            src="Photos/_DSC5842.jpg"
+            alt="Je pense que tu m'aimes"
+            style="
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              object-position: center 1px;
+            "
+          />
+        </div>
+        <div class="polaroid-caption">Je pense que tu m'aimes ❤️</div>
+      </div>
+
+      <!-- Polaroid 2 - Medium (top right, overlapping with 3) -->
+      <div class="polaroid polaroid-medium polaroid-2">
+        <div class="polaroid-image">
+          <img
+            src="Photos/IMG_3454.jpg"
+            alt="Une queencesse"
+            style="width: 100%; height: 100%; object-fit: cover"
+          />
+        </div>
+        <div class="polaroid-caption">Une queencesse 💕</div>
+      </div>
+
+      <!-- Polaroid 3 - Medium (top right, behind 2) -->
+      <div class="polaroid polaroid-medium polaroid-3">
+        <div class="polaroid-image">
+          <img
+            src="Photos/IMG_3567.jpg"
+            alt="Et son troubadour"
+            style="width: 100%; height: 100%; object-fit: cover"
+          />
+        </div>
+        <div class="polaroid-caption">Et son troubadour 🌸</div>
+      </div>
+
+      <!-- Central Question -->
+      <div class="question-box">
+        <h1 class="question-title">Veux-tu être ma valentine ?</h1>
+        <p class="confirmation-text" id="confirmationText"></p>
+
+        <div class="buttons-container">
+          <button class="btn btn-yes" id="btnYes">
+            <span class="btn-emoji">💖</span>
+            Oui
+          </button>
+          <button class="btn btn-no" id="btnNo">
+            <span class="btn-emoji">😔</span>
+            Non
+          </button>
+        </div>
+      </div>
+      <!-- Polaroid 4 - Medium (bottom left) -->
+      <div class="polaroid polaroid-medium polaroid-4">
+        <div class="polaroid-image">
+          <img
+            src="Photos/IMG_5019.jpeg"
+            alt="SLAYYY"
+            style="width: 100%; height: 100%; object-fit: cover"
+          />
+        </div>
+        <div class="polaroid-caption">Slayyy ✨</div>
+      </div>
+
+      <!-- Polaroid 5 - Small (bottom right) -->
+      <div class="polaroid polaroid-small polaroid-5">
+        <div class="polaroid-image">
+          <img
+            src="Photos/IMG_4244.jpeg"
+            alt="Wiwiwi iwiwi"
+            style="width: 100%; height: 100%; object-fit: cover"
+          />
+        </div>
+        <div class="polaroid-caption">Wiwiwi iwiwi 💗</div>
+      </div>
+    </div>
+
+    <!-- Success Modal (hidden by default) -->
+    <div class="modal" id="successModal">
+      <div class="modal-content">
+        <h2 class="modal-title">Yay! 🎉💕</h2>
+        <p class="modal-text">Je savais que tu dirais oui!</p>
+        <p class="modal-emoji">❤️💖💕💗💓💝</p>
+      </div>
+    </div>
+
+    <!-- Capoo decoration bottom -->
+    <img src="Photos/capoo2.png" alt="Capoo" class="capoo-bottom" />
+
+    <script src="script.js"></script>
+  </body>
+</html>
